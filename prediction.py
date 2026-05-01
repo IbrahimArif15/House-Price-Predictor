@@ -2,6 +2,7 @@ import joblib
 import numpy as np
 import train
 
+# If model hasnt been trained yet, it automatically trains it
 try:
     model = joblib.load("model.pkl")
     scaler = joblib.load("scaler.pkl")

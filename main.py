@@ -2,6 +2,7 @@ import train
 import evaluate
 import prediction
 
+# Asking user for what action they want to perfom.
 if __name__ == "__main__":
     
     while True:
